@@ -1,0 +1,9 @@
+/* CRDD brand accents */
+:root { --crdd-gold: #d5a43d; --bs-primary: #702080; --bs-primary-rgb: 112,32,128; }
+.logo img, #header-wrap.fixed-header .logo img { width: 205px; height: auto; max-height: none; }
+.footer-logo img { background: #fff; padding: 8px; border-radius: 6px; width: 240px; }
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active { color: var(--MKK-primary-color); }
+.footer a:hover { color: var(--crdd-gold); }
+.MKK-btn { border-color: var(--MKK-primary-color); }
+.MKK-btn:hover { border-color: var(--crdd-gold); }
+@media(max-width: 575px) { .logo img, #header-wrap.fixed-header .logo img { width: 160px; } }
