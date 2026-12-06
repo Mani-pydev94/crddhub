@@ -67,6 +67,32 @@ input,
    CRDD Brand Preloader
 =================================== */
 
+.demo-watermark {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  pointer-events: none;
+  user-select: none;
+}
+
+.demo-watermark span {
+  place-self: center;
+  transform: rotate(-25deg);
+  color: rgba(20, 20, 20, 0.14);
+  font: 700 18px/1 sans-serif;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .demo-watermark span {
+    font-size: 12px;
+  }
+}
+
 #ht-preloader {
     position: fixed;
     top: 0;
